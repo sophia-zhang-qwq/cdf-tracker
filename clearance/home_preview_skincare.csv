@@ -1,7 +1,5 @@
-﻿productId,brandId,productName,price,originalPrice,discount,priceDiscount,activityDiscount,activityStock,stock,sellNum,timeLabel,activityId,activityProductId,categoryId,thirdCategoryId
-p15884184,13157,L'oreal歐萊雅複顏滋潤保濕護膚套裝50ml+50ml+15ml+30ml+100ml,845,845,10.0,10.0,10.0,11,11,100+,,500023656,504296164,3022,1100
-p15848007,10162,LANCOME蘭蔻黑金臻寵潤養眼霜15ml,1893,3155,6.0,6.0,6.0,1,1,28,,500023656,504296205,3039,2813
-p15741057,10123,Estée Lauder雅詩蘭黛 Advanced Night Repair 特潤修護肌活精華露 100ml,1505,1505,10.0,10.0,10.0,27,27,300+,,500023656,504296163,3022,1096
-p15737157,10085,BOBBI BROWN芭比波朗至盈呵護亮顏美肌乳(素顏霜)璨香檳30ml,336,740,4.5,4.5,4.5,4,4,9,,500023656,504296209,3022,1091
-p15781911,10123,ESTEE LAUDER雅詩蘭黛 第五代升級再生基因修復眼霜15毫升,530,530,10.0,10.0,10.0,32,32,100+,,500023656,504296215,3039,2813
-p15832834,13105,fresh馥蕾詩古源白松露珍萃修護精華 30ml,2980,2980,10.0,10.0,10.0,4,4,16,,500023656,504296241,3022,1096
+﻿productId,brandId,productName,price,originalPrice,discount,priceDiscount,activityDiscount,activityStock,stock,sellNum,timeLabel,activityId,activityProductId,categoryId,thirdCategoryId,pictureUrl
+p15884184,13157,L'oreal歐萊雅複顏滋潤保濕護膚套裝50ml+50ml+15ml+30ml+100ml,254,845,3,3,3,23,34,100+,,500023976,504335417,3022,1100,https://pic.cdfmembers.com/cd/shenqiProduct/67dbbdc52f362c07cd99d338.png/webp400
+p15826124,20490,Kiehl's科顏氏柔潤防曬隔離乳SPF50 60ml,173,575,3,3,3,7,7,64,,500023976,504335408,3022,1092,https://pic.cdfmembers.com/cd/shenqiProduct/64a7b4107223f30ba6333757.jpg/webp400
+p15741438,10123,ESTEE LAUDER  雅詩蘭黛 Advanced Night Repair 肌透修護密集精華眼膜 8 pa,231,770,3,3,3,6,6,85,,500023976,504335411,3039,2329,https://pic.cdfmembers.com/cd/shenqiProduct/61976c0543c55057abc25885.jpg/webp400
+p15890631,13157,L'oreal 歐萊雅複顏玻尿酸水光充盈套裝,149,495,3,3,3,2,2,5,,500023976,504335400,3022,1100,https://pic.cdfmembers.com/cd/shenqiProduct/68f6fa34861d3b4f08723232.jpg/webp400
