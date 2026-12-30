@@ -28,7 +28,8 @@ session = requests.Session()
 session.headers.update(headers)
 session.cookies.update(COOKIES)
 favor_token = "2C5FBFA3CAB5CF65ED75D7A68373927085C413F2D1FC4AE9A2C9336FAC35E9F0890BA0A7D317F27B9A3D97F277FF4319DAEA26752A1D56B6"
-favor_ymt = "format=json&appid=71&accesstoken=2C5FBFA3CAB5CF657BD268641840AF206586FAED73C79637DEAF025B52B56367279D2E7C27A2A48462D1FA6A593C96CDDB370432B9514C68&userid=626699686&os=iOS&client=iOS&requestid=a34b7689-8ae0-c586-b622-fb87284019ec&idfa=e38dacf2-22ce-79ce-b7c1-910aca56b78f&imei=e38dacf2-22ce-79ce-b7c1-910aca56b78f&mchId=604163145&language=zh_TW"
+#favor_ymt = "format=json&appid=71&accesstoken=2C5FBFA3CAB5CF657BD268641840AF206586FAED73C79637DEAF025B52B56367279D2E7C27A2A48462D1FA6A593C96CDDB370432B9514C68&userid=626699686&os=iOS&client=iOS&requestid=a34b7689-8ae0-c586-b622-fb87284019ec&idfa=e38dacf2-22ce-79ce-b7c1-910aca56b78f&imei=e38dacf2-22ce-79ce-b7c1-910aca56b78f&mchId=604163145&language=zh_TW"
+favor_ymt = 'format=json&appid=71&accesstoken=2C5FBFA3CAB5CF65A9AEE6C0BA0B2D82F47732316D25192540545DFF8BDFF9C148FA46DA60C7A026EB021C1201CE1F2CF14470BC736A4895&userid=626699686&os=android&client=android&requestid=e9b80f83-9b80-64e3-b1b0-65caaa601811&idfa=e38dacf2-22ce-79ce-b7c1-910aca56b78f&imei=e38dacf2-22ce-79ce-b7c1-910aca56b78f&mchId=604163145&language=zh_TW'
 session.cookies.update({"_token": favor_token})
 session.headers["ymt-pars"] = favor_ymt
 
@@ -59,7 +60,7 @@ while True:
     # 根据实际 response 调一下即可
     # -------------------------
     orders = data.get("productList", [])
-
+    
     if len(orders) == 0:
         break
 
@@ -96,7 +97,8 @@ for p in all_products:
         "activityStock": p.get("stockStatus"),
 
         "discountInfo": p.get("discountInfo"),
-        "promotionInfo": p.get("promotionInfo"),})
+        "promotionInfo": p.get("promotionInfo"),
+        "pictureUrl": p.get("pic")})
 
 df = pd.DataFrame(rows)
 
